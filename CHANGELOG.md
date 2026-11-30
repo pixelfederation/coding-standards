@@ -2,6 +2,19 @@
 
 All notable changes from version 4.0.0 onward are documented in this file.
 
+## 6.4.0
+
+### Added
+
+- Added the `SlevomatCodingStandard.TypeHints.RequireTrailingCommaInArrayShape` rule, which requires a trailing comma
+  in non-empty multi-line PHPDoc array shapes.
+
+### Changed
+
+- Updated Slevomat Coding Standard to 8.32.0. Projects may see new `PropertyTypeHint` errors for properties whose last
+  modifier is `readonly` or an asymmetric visibility, and new `DNFTypeHintFormat` errors because `shortNullable` is
+  now checked in all annotations.
+
 ## 6.3.0
 
 ### Added

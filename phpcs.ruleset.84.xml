@@ -7,7 +7,7 @@
     =============================
 
     squizlabs/php_codesniffer: 4.0.4
-    slevomat/coding-standard: 8.31.1
+    slevomat/coding-standard: 8.32.0
   -->
 
   <description>PixelFederation ruleset for PHP 8.4.</description>
@@ -520,6 +520,7 @@
   <rule ref="SlevomatCodingStandard.TypeHints.ParameterTypeHint"/>
   <rule ref="SlevomatCodingStandard.TypeHints.ParameterTypeHintSpacing"/>
   <rule ref="SlevomatCodingStandard.TypeHints.PropertyTypeHint"/>
+  <rule ref="SlevomatCodingStandard.TypeHints.RequireTrailingCommaInArrayShape"/>
   <rule ref="SlevomatCodingStandard.TypeHints.ReturnTypeHint"/>
   <rule ref="SlevomatCodingStandard.TypeHints.ReturnTypeHintSpacing"/>
   <rule ref="SlevomatCodingStandard.TypeHints.UselessConstantTypeHint"/>
