@@ -5,14 +5,18 @@
   "type": "phpcodesniffer-standard",
   "authors": [
     {
-      "name": "Martin Fris",
-      "email": "mfris@pixelfederation.com"
+      "name": "Jozef Hrnčár",
+      "email": "jhrncar@pixelfederation.com"
+    },
+    {
+      "name": "Martin Škorupa",
+      "email": "mskorupa@pixelfederation.com"
     }
   ],
   "homepage": "https://github.com/pixelfederation/coding-standards",
   "require": {
     "php": "^8.4",
-    "slevomat/coding-standard": "^8.31.1",
+    "slevomat/coding-standard": "^8.32.0",
     "squizlabs/php_codesniffer": "^4.0.4"
   },
   "require-dev": {
